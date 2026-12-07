@@ -224,6 +224,7 @@ SUBDIR=	\
 	libmchain \
 	lindebugfs \
 	linuxkpi \
+	linuxkpi_dmabuf \
 	linuxkpi_hdmi \
 	linuxkpi_video \
 	linuxkpi_wlan \
