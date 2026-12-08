@@ -716,6 +716,7 @@ _mpr=		mpr
 
 .if ${MK_TESTS} != "no" || defined(ALL_MODULES)
 SUBDIR+=	ktest
+SUBDIR+=	sw_sync
 SUBDIR+=	tests
 .endif
 
